@@ -27,16 +27,16 @@ const verticalDots = {
 export default function AllHighlightsPage() {
   return (
     <div className="relative min-h-screen w-full overflow-x-hidden bg-white transition-colors duration-300 dark:bg-black">
-      <div className="pointer-events-none absolute bottom-0 left-[30%] top-0 hidden w-0 border-r border-black/30 dark:border-white/[0.15] md:block" style={verticalDots} />
-      <div className="pointer-events-none absolute bottom-0 right-[30%] top-0 hidden w-0 border-r border-black/30 dark:border-white/[0.15] md:block" style={verticalDots} />
+      <div className="pointer-events-none absolute bottom-0 left-[22%] top-0 hidden w-0 border-r border-black/30 dark:border-white/[0.15] md:block" style={verticalDots} />
+      <div className="pointer-events-none absolute bottom-0 right-[22%] top-0 hidden w-0 border-r border-black/30 dark:border-white/[0.15] md:block" style={verticalDots} />
       <div className="pointer-events-none absolute left-0 right-0 top-[22vh] h-0 border-b border-black/30 dark:border-white/[0.15]" style={horizontalDots} />
       <div className="pointer-events-none absolute left-0 right-0 top-[calc(22vh+112px)] h-0 border-b border-black/30 dark:border-white/[0.15]" style={horizontalDots} />
 
       {[
-        { top: "22vh", left: "30%" },
-        { top: "22vh", right: "30%" },
-        { top: "calc(22vh + 112px)", left: "30%" },
-        { top: "calc(22vh + 112px)", right: "30%" },
+        { top: "22vh", left: "22%" },
+        { top: "22vh", right: "22%" },
+        { top: "calc(22vh + 112px)", left: "22%" },
+        { top: "calc(22vh + 112px)", right: "22%" },
       ].map((position, index) => (
         <div
           key={index}
@@ -45,14 +45,14 @@ export default function AllHighlightsPage() {
         />
       ))}
 
-      <div className="absolute left-0 right-0 top-0 h-[22vh] md:left-[30%] md:right-[30%]">
+      <div className="absolute left-0 right-0 top-0 h-[22vh] md:left-[22%] md:right-[22%]">
         <FooterBackground />
         <div className="pointer-events-auto absolute bottom-3 right-2 z-10">
           <CurrentTime />
         </div>
       </div>
 
-      <header className="absolute left-0 right-0 top-[22vh] z-20 flex h-[112px] items-center px-4 md:left-[30%] md:right-[30%]">
+      <header className="absolute left-0 right-0 top-[22vh] z-20 flex h-[112px] items-center px-4 md:left-[22%] md:right-[22%]">
         <div className="flex w-full items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
@@ -77,7 +77,7 @@ export default function AllHighlightsPage() {
         </div>
       </header>
 
-      <main className="relative z-10 ml-0 mr-0 flex flex-col px-4 pb-16 pt-[calc(22vh+112px)] md:ml-[30%] md:mr-[30%]">
+      <main className="relative z-10 ml-0 mr-0 flex flex-col px-4 pb-16 pt-[calc(22vh+112px)] md:ml-[22%] md:mr-[22%]">
         <div className="flex items-center justify-between gap-4 py-5">
           <p className="text-[12px] leading-relaxed text-zinc-500 dark:text-zinc-400">
             Moments, milestones, and recognition along the way.

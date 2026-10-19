@@ -31,8 +31,8 @@ export default function AllExperiencePage() {
       <RightNavbar />
 
       {/* Vertical Lines - Ultra-fine Micro Dots */}
-      <div className="absolute top-0 bottom-0 left-[30%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
-      <div className="absolute top-0 bottom-0 right-[30%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
+      <div className="absolute top-0 bottom-0 left-[22%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
+      <div className="absolute top-0 bottom-0 right-[22%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
 
       {/* Horizontal Lines - Ultra-fine Micro Dots */}
       <div className="absolute left-0 right-0 top-[var(--experience-hero)] h-0 border-b border-black/30 dark:border-white/[0.15] pointer-events-none" style={{ maskImage: 'repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)' }} />
@@ -40,10 +40,10 @@ export default function AllExperiencePage() {
 
       {/* Ultra-Tiny Solid Nodes */}
       {[
-        { top: 'var(--experience-hero)', left: '30%' },
-        { top: 'var(--experience-hero)', right: '30%' },
-        { top: 'calc(var(--experience-hero) + 112px)', left: '30%' },
-        { top: 'calc(var(--experience-hero) + 112px)', right: '30%' },
+        { top: 'var(--experience-hero)', left: '22%' },
+        { top: 'var(--experience-hero)', right: '22%' },
+        { top: 'calc(var(--experience-hero) + 112px)', left: '22%' },
+        { top: 'calc(var(--experience-hero) + 112px)', right: '22%' },
       ].map((pos, i) => (
         <div key={i} className="absolute w-[2px] h-[2px] bg-black/50 dark:bg-white/[0.25] pointer-events-none z-10 hidden md:block"
           style={{
@@ -55,13 +55,13 @@ export default function AllExperiencePage() {
       ))}
 
       {/* Cell 1: Experience Timeline */}
-      <div className="absolute left-0 right-0 md:left-[30%] md:right-[30%] top-0 h-[var(--experience-hero)] -z-0 pointer-events-auto overflow-hidden">
+      <div className="absolute left-0 right-0 md:left-[22%] md:right-[22%] top-0 h-[var(--experience-hero)] -z-0 pointer-events-auto overflow-hidden">
         <FooterBackground />
         <ExperienceTimeline onSelect={selectExperience} />
       </div>
 
       {/* Cell 2: Header with Back Button + Title + Controls */}
-      <div className="absolute left-0 right-0 md:left-[30%] md:right-[30%] top-[var(--experience-hero)] h-[112px] flex items-center px-4 z-50">
+      <div className="absolute left-0 right-0 md:left-[22%] md:right-[22%] top-[var(--experience-hero)] h-[112px] flex items-center px-4 z-50">
         <div className="flex w-full items-center justify-between">
           {/* Left: Back + Title */}
           <div className="flex items-center gap-5">
@@ -91,7 +91,7 @@ export default function AllExperiencePage() {
 
       {/* Content Section */}
       <div
-        className="pointer-events-none ml-0 mr-0 md:ml-[30%] md:mr-[30%] pt-[calc(var(--experience-hero)+112px)] pb-16 px-4 flex flex-col z-10 relative"
+        className="pointer-events-none ml-0 mr-0 md:ml-[22%] md:mr-[22%] pt-[calc(var(--experience-hero)+112px)] pb-16 px-4 flex flex-col z-10 relative"
       >
         <div className="pointer-events-auto relative pt-0 pb-6">
 
@@ -265,7 +265,7 @@ export default function AllExperiencePage() {
 
                               return (
                                 <li key={i} className="flex items-start gap-1.5">
-                                  <span className="text-zinc-400 dark:text-zinc-500 mt-[2px] text-[14px] leading-none">•</span>
+                                  <span className="text-zinc-400 dark:text-zinc-500 mt-[2px] text-[14px] leading-none">â€¢</span>
                                   <span>
                                     {detail.length > 0 ? (
                                       <>

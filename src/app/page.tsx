@@ -40,8 +40,8 @@ export default async function Home() {
       <RightNavbar />
 
       {/* Vertical Lines - Ultra-fine Micro Dots */}
-      <div className="absolute top-0 bottom-0 left-[30%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
-      <div className="absolute top-0 bottom-0 right-[30%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
+      <div className="absolute top-0 bottom-0 left-[22%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
+      <div className="absolute top-0 bottom-0 right-[22%] w-0 border-r border-black/30 dark:border-white/[0.15] pointer-events-none hidden md:block" style={{ maskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)' }} />
 
       {/* Horizontal Lines - Ultra-fine Micro Dots */}
       <div className="absolute left-0 right-0 top-[22vh] h-0 border-b border-black/30 dark:border-white/[0.15] pointer-events-none" style={{ maskImage: 'repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)' }} />
@@ -49,10 +49,10 @@ export default async function Home() {
 
       {/* Ultra-Tiny Solid Nodes */}
       {[
-        { top: '22vh', left: '30%' },
-        { top: '22vh', right: '30%' },
-        { top: 'calc(22vh + 112px)', left: '30%' },
-        { top: 'calc(22vh + 112px)', right: '30%' },
+        { top: '22vh', left: '22%' },
+        { top: '22vh', right: '22%' },
+        { top: 'calc(22vh + 112px)', left: '22%' },
+        { top: 'calc(22vh + 112px)', right: '22%' },
       ].map((pos, i) => (
         <div key={i} className="absolute w-[2px] h-[2px] bg-black/50 dark:bg-white/[0.25] pointer-events-none z-10 hidden md:block"
           style={{
@@ -64,7 +64,7 @@ export default async function Home() {
       ))}
 
       {/* Cell 1: Banner */}
-      <div className="absolute left-0 right-0 md:left-[30%] md:right-[30%] top-0 h-[22vh] -z-0 pointer-events-auto overflow-hidden bg-white dark:bg-black shadow-[0_4px_12px_rgba(2,6,23,0.04)] dark:shadow-[0_4px_12px_rgba(2,6,23,0.10)]">
+      <div className="absolute left-0 right-0 md:left-[22%] md:right-[22%] top-0 h-[22vh] -z-0 pointer-events-auto overflow-hidden bg-white dark:bg-black shadow-[0_4px_12px_rgba(2,6,23,0.04)] dark:shadow-[0_4px_12px_rgba(2,6,23,0.10)]">
         <Image
           src="/banner-light.jpg"
           alt=""
@@ -97,7 +97,7 @@ export default async function Home() {
       </div>
 
       {/* Cell 2: Profile Section - 112px height to wrap the framed image (13px gap top/bottom) */}
-      <div className="absolute left-0 right-0 md:left-[30%] md:right-[30%] top-[22vh] h-[112px] flex items-center px-4 z-50">
+      <div className="absolute left-0 right-0 md:left-[22%] md:right-[22%] top-[22vh] h-[112px] flex items-center px-4 z-50">
         <div className="flex w-full items-center justify-between">
 
           <div className="flex items-center gap-4 sm:gap-5">
@@ -135,15 +135,15 @@ export default async function Home() {
       </div>
 
       {/* Flowing Content Section */}
-      <div className="ml-0 mr-0 md:ml-[30%] md:mr-[30%] pt-[calc(22vh+112px)] pb-0 px-4 flex flex-col z-10 relative min-h-screen">
+      <div className="ml-0 mr-0 md:ml-[22%] md:mr-[22%] pt-[calc(22vh+112px)] pb-0 px-4 flex flex-col z-10 relative min-h-screen">
         <p className="text-[14px] sm:text-[15px] text-zinc-600 dark:text-zinc-300 leading-relaxed mt-4">
           Software engineer. I build concurrent systems, backend services, and production AI/ML.
         </p>
 
         <ul className="text-[14px] sm:text-[15px] text-zinc-600 dark:text-zinc-300 leading-relaxed mt-4 pl-4">
-          <li className="flex gap-1.5"><span>•</span><span>Systems, open source, and applied AI/ML are what pull me in.</span></li>
-          <li className="flex gap-1.5"><span>•</span><span>Shipped thread-safe MQTT networking into an Android app with <span className="font-semibold text-zinc-900 dark:text-white">1M+ installs</span> at GSoC 2026, and ML-driven Wi-Fi RTT localization at Samsung that cut ranging error by <span className="font-semibold text-zinc-900 dark:text-white">31%</span>.</span></li>
-          <li className="flex gap-1.5"><span>•</span><span>Currently an <span className="font-semibold text-zinc-900 dark:text-white">SDE Intern at GoCredit AI</span>, and building <span className="font-semibold text-zinc-900 dark:text-white">VentureIQ</span>, <span className="font-semibold text-zinc-900 dark:text-white">CampusSync</span> and <span className="font-semibold text-zinc-900 dark:text-white">Unslop</span> on the side.</span></li>
+          <li className="flex gap-1.5"><span>â€¢</span><span>Systems, open source, and applied AI/ML are what pull me in.</span></li>
+          <li className="flex gap-1.5"><span>â€¢</span><span>Shipped thread-safe MQTT networking into an Android app with <span className="font-semibold text-zinc-900 dark:text-white">1M+ installs</span> at GSoC 2026, and ML-driven Wi-Fi RTT localization at Samsung that cut ranging error by <span className="font-semibold text-zinc-900 dark:text-white">31%</span>.</span></li>
+          <li className="flex gap-1.5"><span>â€¢</span><span>Currently an <span className="font-semibold text-zinc-900 dark:text-white">SDE Intern at GoCredit AI</span>, and building <span className="font-semibold text-zinc-900 dark:text-white">VentureIQ</span>, <span className="font-semibold text-zinc-900 dark:text-white">CampusSync</span> and <span className="font-semibold text-zinc-900 dark:text-white">Unslop</span> on the side.</span></li>
         </ul>
 
         {/* Buttons */}
@@ -214,7 +214,7 @@ export default async function Home() {
                   <line x1="16" y1="13" x2="8" y2="13" />
                   <line x1="16" y1="17" x2="8" y2="17" />
                 </svg>
-                Résumé
+                RÃ©sumÃ©
               </div>
             </SoftPillButton>
           </div>
